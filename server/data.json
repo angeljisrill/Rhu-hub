@@ -1,0 +1,401 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@rhu.com",
+      "password": "$2a$10$G5B/M7UUYA/DnGIsFzPt..oUVNl3XoLAKSAu4clZh3mwcCsnpi5AS",
+      "phone": "",
+      "role": "admin",
+      "created_at": "2026-04-18T07:03:22.256Z"
+    },
+    {
+      "id": 2,
+      "name": "Jisrill angel",
+      "email": "jisrill@gmail.com",
+      "password": "$2a$10$XXE1dkiwYzHuH8uP6ny.L.X2Ft.qYlVcbqpCnSvxw1/Q2sZUx/ppe",
+      "phone": "09123123455",
+      "role": "patient",
+      "created_at": "2026-04-18T07:05:50.634Z"
+    },
+    {
+      "id": 3,
+      "name": "Juan Dela Cruz",
+      "email": "juan@test.com",
+      "password": "$2a$10$YCEp9Cc.bZ1C/TO587d25eMRxT2Rn610fT3rwBDzfisZ9Nt7uOigO",
+      "phone": "0917-123-4567",
+      "role": "patient",
+      "created_at": "2026-04-18T07:10:31.580Z"
+    },
+    {
+      "id": 4,
+      "name": "gales buang",
+      "email": "gales@gmail.com",
+      "password": "$2a$10$jhz.AOjRYY0gM5/FzfjvR.8YIUB/dRQXNkoUilN.RQgqOTdbEdvfG",
+      "phone": "09456213978",
+      "role": "patient",
+      "created_at": "2026-04-21T05:15:11.947Z"
+    },
+    {
+      "id": 5,
+      "name": "ji angel",
+      "email": "ji@gmail.com",
+      "password": "$2a$10$jnnmiUIsA9/tJKvkzcsHC.Q7.BqsdNQFuQyMm9wxCg9zvvgQibPxi",
+      "phone": "0362717339",
+      "role": "patient",
+      "created_at": "2026-04-21T05:19:19.086Z"
+    },
+    {
+      "id": 6,
+      "name": "Jisrill Gwapa",
+      "email": "angel@gmail.com",
+      "password": "$2a$10$4jTyfGn10Bmw6.EnHrnBKOiUztmnFtzl26paBWCZ6UjT3hm1G3kqC",
+      "phone": "0936124578",
+      "role": "patient",
+      "created_at": "2026-04-21T09:07:23.395Z"
+    },
+    {
+      "id": 7,
+      "name": "kerby san",
+      "email": "kerby@gmail.com",
+      "password": "$2a$10$D0MuQnVFRjggUowAwQxFLejwpFCbCgVvNPaHzX42gW2ry..7XnqwO",
+      "phone": "0932145678",
+      "role": "patient",
+      "created_at": "2026-04-21T23:50:05.863Z"
+    },
+    {
+      "id": 8,
+      "name": "pia sanico",
+      "email": "pia@gmail.com",
+      "password": "$2a$10$ARKFkQnL3/r6WSIkYsQh5eFfUbU60Hh4X1eiWZnJBCLu/V7zjviGu",
+      "phone": "09361456756",
+      "role": "patient",
+      "created_at": "2026-04-22T07:41:59.165Z"
+    },
+    {
+      "id": 9,
+      "name": "jj angel",
+      "email": "jj@gmail.com",
+      "password": "$2a$10$hcuDBxNcAvrAzviE0gSDc.MWv2WhqfbB4/x8cRmdlvJT1JtLsP1q2",
+      "phone": "093256145",
+      "role": "patient",
+      "created_at": "2026-04-26T09:10:32.967Z"
+    },
+    {
+      "id": 10,
+      "name": "bon angel",
+      "email": "bon@gmail.com",
+      "password": "$2a$10$9DRbl3dqzytDZySUnPCO8.h0kDGs1uKeHM6KPzN2mnahM7zWIknVO",
+      "phone": "0936124578",
+      "role": "patient",
+      "created_at": "2026-04-26T09:46:48.095Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "fullname": "Jisrill angel",
+      "birthdate": "2007-05-05",
+      "gender": "Female",
+      "contact": "09123123124",
+      "address": "Zone 4 katipunan villanueva mis or",
+      "date": "2026-04-22",
+      "time": "10:30 AM",
+      "concern": "Vaccination",
+      "status": "approved",
+      "admin_feedback": "yawa ka",
+      "updated_time": "01:00 PM",
+      "created_at": "2026-04-18T07:07:07.969Z"
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "fullname": "gales buang",
+      "birthdate": "2026-04-10",
+      "gender": "Male",
+      "contact": "0935445343",
+      "address": "villa",
+      "date": "2026-04-30",
+      "time": "04:30 PM",
+      "concern": "Maternal Care",
+      "status": "disapproved",
+      "admin_feedback": "",
+      "updated_time": "",
+      "created_at": "2026-04-21T05:16:10.264Z"
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "fullname": "ji angel",
+      "birthdate": "2026-05-07",
+      "gender": "Female",
+      "contact": "09362717339",
+      "address": "Sta ana",
+      "date": "2026-04-30",
+      "time": "08:30 AM",
+      "concern": "Anti-rabies",
+      "status": "disapproved",
+      "admin_feedback": "",
+      "updated_time": "",
+      "created_at": "2026-04-21T05:22:42.768Z"
+    },
+    {
+      "id": 4,
+      "user_id": 5,
+      "fullname": "ji angel",
+      "birthdate": "2015-07-09",
+      "gender": "Female",
+      "contact": "0947656565",
+      "address": "pob 2",
+      "date": "2026-04-22",
+      "time": "01:00 PM",
+      "concern": "Anti-rabies",
+      "status": "approved",
+      "admin_feedback": "hello\n",
+      "updated_time": "02:30 PM",
+      "created_at": "2026-04-21T09:00:02.850Z"
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "fullname": "baks ganzan",
+      "birthdate": "2017-01-01",
+      "gender": "Male",
+      "contact": "09486556565",
+      "address": "tambal 2",
+      "date": "2026-04-22",
+      "time": "01:00 PM",
+      "concern": "Dental",
+      "status": "approved",
+      "admin_feedback": "doausduasdasjdapsjd",
+      "updated_time": "04:30 PM",
+      "created_at": "2026-04-21T09:04:46.310Z"
+    },
+    {
+      "id": 6,
+      "user_id": 6,
+      "fullname": "Jisrill Gwapa",
+      "birthdate": "2026-04-03",
+      "gender": "Male",
+      "contact": "0912345678",
+      "address": "Sta ana",
+      "date": "2026-04-24",
+      "time": "04:30 PM",
+      "concern": "Dental",
+      "status": "approved",
+      "admin_feedback": "kncjsdncwjk",
+      "updated_time": "01:30 PM",
+      "created_at": "2026-04-21T09:08:00.196Z"
+    },
+    {
+      "id": 7,
+      "user_id": 7,
+      "fullname": "kerby san",
+      "birthdate": "2026-04-17",
+      "gender": "Female",
+      "contact": "0945487854",
+      "address": "CDO",
+      "date": "2026-04-27",
+      "time": "10:30 AM",
+      "concern": "Maternal Care",
+      "status": "approved",
+      "admin_feedback": "no checkup for todays video haha",
+      "updated_time": "04:30 PM",
+      "created_at": "2026-04-21T23:50:59.712Z"
+    },
+    {
+      "id": 8,
+      "user_id": 8,
+      "fullname": "pia sanico",
+      "birthdate": "2026-04-18",
+      "gender": "Female",
+      "contact": "0912345678",
+      "address": "CDO",
+      "date": "2026-04-25",
+      "time": "10:30 AM",
+      "concern": "Laboratory Test",
+      "status": "approved",
+      "admin_feedback": "mfnbgjfhgsdu",
+      "updated_time": "02:00 PM",
+      "created_at": "2026-04-22T07:43:04.142Z"
+    },
+    {
+      "id": 9,
+      "user_id": 9,
+      "fullname": "jj angel",
+      "birthdate": "2026-04-09",
+      "gender": "Female",
+      "contact": "0936541535",
+      "address": "Sta ana",
+      "date": "2026-05-01",
+      "time": "02:30 PM",
+      "concern": "Vaccination",
+      "status": "approved",
+      "admin_feedback": "hubog ko",
+      "updated_time": "10:30 AM",
+      "created_at": "2026-04-26T09:11:06.060Z",
+      "updated_date": "2026-05-03"
+    },
+    {
+      "id": 10,
+      "user_id": 10,
+      "fullname": "bon angel",
+      "birthdate": "2026-04-04",
+      "gender": "Female",
+      "contact": "0912345678",
+      "address": "bugo",
+      "date": "2026-04-30",
+      "time": "03:00 PM",
+      "concern": "Laboratory Test",
+      "status": "approved",
+      "admin_feedback": "no nurses are available",
+      "updated_time": "04:00 PM",
+      "created_at": "2026-04-26T09:47:09.514Z",
+      "updated_date": "2026-04-10"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "appointment_id": 1,
+      "message": "Your appointment for Vaccination has been approved. Scheduled for 2026-04-22 at 01:00 PM. Admin note: yawa ka",
+      "is_read": true,
+      "created_at": "2026-04-18T07:16:25.782Z"
+    },
+    {
+      "id": 2,
+      "user_id": 5,
+      "appointment_id": 4,
+      "message": "Your appointment for Anti-rabies has been approved. Scheduled for 2026-04-22 at 01:00 PM.",
+      "is_read": false,
+      "created_at": "2026-04-21T09:01:08.356Z"
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "appointment_id": 4,
+      "message": "Your appointment for Anti-rabies has been approved. Scheduled for 2026-04-22 at 02:30 PM. Admin note: hello\n",
+      "is_read": false,
+      "created_at": "2026-04-21T09:01:26.214Z"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "appointment_id": 5,
+      "message": "Your appointment for Dental has been approved. Scheduled for 2026-04-22 at 04:30 PM. Admin note: doausduasdasjdapsjd",
+      "is_read": true,
+      "created_at": "2026-04-21T09:05:13.605Z"
+    },
+    {
+      "id": 5,
+      "user_id": 6,
+      "appointment_id": 6,
+      "message": "Your appointment for Dental has been approved. Scheduled for 2026-04-24 at 01:30 PM. Admin note: kncjsdncwjk",
+      "is_read": true,
+      "created_at": "2026-04-21T09:09:43.120Z"
+    },
+    {
+      "id": 6,
+      "user_id": 7,
+      "appointment_id": 7,
+      "message": "Your appointment for Maternal Care has been approved. Scheduled for 2026-04-27 at 04:30 PM. Admin note: no checkup for todays video haha",
+      "is_read": false,
+      "created_at": "2026-04-22T00:00:51.391Z"
+    },
+    {
+      "id": 7,
+      "user_id": 7,
+      "appointment_id": 7,
+      "message": "Your appointment for Maternal Care on 2026-04-27 was disapproved. Admin note: no checkup for todays video haha Rescheduled to 04:30 PM.",
+      "is_read": true,
+      "created_at": "2026-04-22T00:01:03.633Z"
+    },
+    {
+      "id": 8,
+      "user_id": 7,
+      "appointment_id": 7,
+      "message": "Your appointment for Maternal Care has been approved. Scheduled for 2026-04-27 at 04:30 PM. Admin note: no checkup for todays video haha",
+      "is_read": false,
+      "created_at": "2026-04-22T00:01:10.483Z"
+    },
+    {
+      "id": 9,
+      "user_id": 4,
+      "appointment_id": 2,
+      "message": "Your appointment for Maternal Care on 2026-04-30 was disapproved.",
+      "is_read": false,
+      "created_at": "2026-04-22T00:01:22.650Z"
+    },
+    {
+      "id": 10,
+      "user_id": 5,
+      "appointment_id": 3,
+      "message": "Your appointment for Anti-rabies on 2026-04-30 was disapproved.",
+      "is_read": false,
+      "created_at": "2026-04-22T00:01:24.108Z"
+    },
+    {
+      "id": 11,
+      "user_id": 2,
+      "appointment_id": 1,
+      "message": "Your appointment for Vaccination has been approved. Scheduled for 2026-04-22 at 01:00 PM.",
+      "is_read": false,
+      "created_at": "2026-04-22T00:01:35.841Z"
+    },
+    {
+      "id": 12,
+      "user_id": 8,
+      "appointment_id": 8,
+      "message": "Your appointment for Laboratory Test has been approved. Scheduled for 2026-04-25 at 10:30 AM.",
+      "is_read": false,
+      "created_at": "2026-04-22T07:44:39.959Z"
+    },
+    {
+      "id": 13,
+      "user_id": 8,
+      "appointment_id": 8,
+      "message": "Your appointment for Laboratory Test has been approved. Scheduled for 2026-04-25 at 02:00 PM. Admin note: mfnbgjfhgsdu",
+      "is_read": false,
+      "created_at": "2026-04-22T07:46:02.562Z"
+    },
+    {
+      "id": 14,
+      "user_id": 9,
+      "appointment_id": 9,
+      "message": "Your appointment for Vaccination has been approved. Scheduled for 2026-05-01 at 02:30 PM.",
+      "is_read": false,
+      "created_at": "2026-04-26T09:11:51.568Z"
+    },
+    {
+      "id": 15,
+      "user_id": 9,
+      "appointment_id": 9,
+      "message": "Your appointment for Vaccination has been approved. Scheduled for 2026-05-03 at 10:30 AM. Admin note: hubog ko",
+      "is_read": false,
+      "created_at": "2026-04-26T09:14:23.845Z"
+    },
+    {
+      "id": 16,
+      "user_id": 10,
+      "appointment_id": 10,
+      "message": "Your appointment for Laboratory Test on 2026-04-30 was disapproved.",
+      "is_read": false,
+      "created_at": "2026-04-26T09:47:48.748Z"
+    },
+    {
+      "id": 17,
+      "user_id": 10,
+      "appointment_id": 10,
+      "message": "Your appointment for Laboratory Test has been approved. Scheduled for 2026-04-10 at 04:00 PM. Admin note: no nurses are available",
+      "is_read": false,
+      "created_at": "2026-04-26T09:48:20.948Z"
+    }
+  ],
+  "_counters": {
+    "users": 10,
+    "appointments": 10,
+    "notifications": 17
+  }
+}
